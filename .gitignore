@@ -1,0 +1,9 @@
+# Meaning:Dont upload these
+# Installed packages
+node_modules/
+
+# Environment variables and secrets
+.env
+
+# Uploaded files
+uploads/
